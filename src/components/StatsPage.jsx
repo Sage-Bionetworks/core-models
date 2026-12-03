@@ -7,6 +7,7 @@ const PUBLISHED_ORGS = [
   { id: 'sage.schemas.ad',    label: 'ADKP' },
   { id: 'sage.schemas.elite', label: 'ELITE' },
   { id: 'NAMhub',             label: 'NAMHub' },
+  { id: 'org.synapse.circle', label: 'CIRCLE' },
 ]
 
 // One accent colour per bar — cycles through a curated palette

@@ -52,7 +52,8 @@ PUBLISHED_ORGS = {
     "sage.schemas.ad",
     "sage.schemas.elite",
     "NAMhub",
-    "org.synapse.classic"
+    "org.synapse.classic",
+    "org.synapse.circle"
 }
 
 

@@ -21,6 +21,13 @@ export const DCC_DATA = [
     portal: { label: 'ampals.synapse.org', url: 'https://ampals.synapse.org/' },
   },
   {
+    name: 'CIRCLE',
+    repo: { label: 'Sage-Bionetworks/CIRCLE-data-model', url: 'https://github.com/Sage-Bionetworks/CIRCLE-data-model' },
+    schemas: { label: 'registered-json-schemas', url: 'https://github.com/Sage-Bionetworks/CIRCLE-data-model/tree/main/registered-json-schemas' },
+    docs: null,
+    portal: null,
+  },
+  {
     name: 'Classic',
     repo: { label: 'Sage-Bionetworks/CLASSIC', url: 'https://github.com/Sage-Bionetworks/CLASSIC' },
     schemas: { label: 'model', url: 'https://github.com/Sage-Bionetworks/CLASSIC/tree/main/model' },
