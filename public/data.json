@@ -18112,11 +18112,11 @@
     "organization_name": "org.synapse.classic",
     "schema_id": "10611",
     "schema_name": "tier5.measuresInstruments",
-    "version_id": "75381",
-    "semantic_version": "1.0.1",
-    "created_on": "2026-11-16T16:53:01.147Z",
+    "version_id": "80092",
+    "semantic_version": "2.0.0",
+    "created_on": "2026-12-14T16:32:51.415Z",
     "created_by": "3459953",
-    "json_sha256_hex": "1cf22c852d491669013f37780411aadf9b56d677fc2244df9adfeb28f904706f",
+    "json_sha256_hex": "5a90c1866163ef74f6f095abc1a4dc0b137b68e290122b0e9a28f808a6b85afa",
     "status": "published"
   },
   {
